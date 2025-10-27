@@ -1,0 +1,176 @@
+/* ========================
+   BEST SELLER SECTION
+======================== */
+
+.seller-container {
+  background-color: #10ac96;
+  padding: 40px 0;
+  overflow-x: hidden;
+}
+
+.best-seller-heading {
+  text-align: center;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-size: 40px;
+  padding: 40px 20px 50px 20px;
+  letter-spacing: 2px;
+}
+
+.slider {
+  width: 90%;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20px;
+  position: relative;
+}
+
+.slides {
+  display: flex;
+  animation: mymove 16s infinite;
+}
+
+.slide {
+  min-width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.slide-food {
+  height: 250px;
+  width: 350px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.slide-food:hover {
+  transform: scale(1.05);
+}
+
+.food-text {
+  color: #ffffff;
+  font-family: "Roboto";
+  font-size: 18px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.best-seller-btn {
+  height: 40px;
+  width: 150px;
+  background-color: #ffffff;
+  color: #10ac96;
+  border: none;
+  cursor: pointer;
+  font-family: "Roboto";
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.best-seller-btn:hover {
+  background-color: black;
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+/* SLIDE ANIMATION */
+@keyframes mymove {
+  0% {
+    transform: translateX(0);
+  }
+  10% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-100%);
+  }
+  30% {
+    transform: translateX(-100%);
+  }
+  40% {
+    transform: translateX(-200%);
+  }
+  50% {
+    transform: translateX(-200%);
+  }
+  60% {
+    transform: translateX(-300%);
+  }
+  70% {
+    transform: translateX(-300%);
+  }
+  80% {
+    transform: translateX(-400%);
+  }
+  90% {
+    transform: translateX(-400%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* ========================
+   RESPONSIVE DESIGN
+======================== */
+
+/* Tablets (≤992px) */
+@media screen and (max-width: 992px) {
+  .best-seller-heading {
+    font-size: 32px;
+    padding-top: 20px;
+  }
+
+  .slide-food {
+    width: 300px;
+    height: 200px;
+  }
+
+  .food-text {
+    font-size: 16px;
+  }
+
+  .best-seller-btn {
+    width: 130px;
+    height: 36px;
+    font-size: 12px;
+  }
+}
+
+/* Mobiles (≤600px) */
+@media screen and (max-width: 600px) {
+  .best-seller-heading {
+    font-size: 26px;
+    padding: 20px;
+  }
+
+  .slide-food {
+    width: 260px;
+    height: 180px;
+  }
+
+  .food-text {
+    font-size: 14px;
+  }
+
+  .button-container {
+    margin-top: 25px;
+  }
+
+  .best-seller-btn {
+    width: 120px;
+    height: 34px;
+    font-size: 10px;
+  }
+}

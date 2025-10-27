@@ -1,0 +1,299 @@
+.about-container {
+  width: 100%;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/*  ABOUT SECTION  */
+.about-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+.about-content {
+  flex: 1 1 450px;
+  max-width: 550px;
+}
+
+.about-heading {
+  padding-top: 20px;
+  font-size: 38px;
+  font-family: "Roboto", sans-serif;
+  color: #ec1d84;
+  text-transform: uppercase;
+  line-height: 1.4;
+  word-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.about-heading:hover {
+  color: #10ac96;
+  transform: scale(1.03);
+}
+
+.about-text {
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  color: gray;
+  margin: 20px 0;
+  line-height: 1.8;
+}
+
+.about-button {
+  background-color: #ec1d84;
+  color: #ffffff;
+  height: 42px;
+  width: 160px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.about-button:hover {
+  background-color: #000;
+  transform: scale(1.05);
+}
+
+.about-vidoe-container {
+  flex: 1 1 450px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-video {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/*  OFFER SECTION  */
+.offer-card-container {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.offer-heading {
+  color: #ec1d84;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.food-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 190px;
+  width: 190px;
+  background-color: #10ac96;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+.food-item:hover {
+  transform: scale(1.1);
+  background-color: yellow;
+}
+
+.food-image {
+  height: 110px;
+  width: 110px;
+}
+
+.foods-text {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  color: #874063;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+/* WHY CHOOSE SECTION  */
+.why-choose-chutnee-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 80px 60px;
+}
+
+.why-choose-img {
+  flex: 1 1 450px;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.why-choose-img:hover {
+  transform: scale(1.05);
+  border-radius: 50px;
+}
+
+.why-choose-chutnee-text-container {
+  flex: 1 1 450px;
+  max-width: 550px;
+}
+
+.why-choose-chutnee-heading {
+  color: #ec1d84;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.why-choose-sub-heading {
+  color: #874063;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.why-choose-text {
+  color: #874063;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.percent-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  text-align: center;
+}
+
+.percentage-heading {
+  color: #10ac96;
+  font-weight: 700;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.text {
+  color: #874063;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+
+/* Tablets (≤992px) */
+@media screen and (max-width: 992px) {
+  .about-card {
+    flex-direction: column;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .about-video {
+    max-width: 400px;
+  }
+
+  .offer-heading {
+    font-size: 34px;
+  }
+
+  .why-choose-chutnee-container {
+    flex-direction: column;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .why-choose-chutnee-heading {
+    font-size: 32px;
+  }
+
+  .percent-container {
+    justify-content: center;
+  }
+}
+
+/* Mobile Devices (≤600px) */
+@media screen and (max-width: 600px) {
+  .about-card,
+  .why-choose-chutnee-container {
+    padding: 30px 20px;
+  }
+
+  .about-heading {
+    font-size: 26px;
+  }
+
+  .about-text {
+    font-size: 13px;
+  }
+
+  .about-button {
+    width: 130px;
+    height: 38px;
+    font-size: 11px;
+  }
+
+  .about-video {
+    max-width: 100%;
+  }
+
+  .offer-heading {
+    font-size: 28px;
+  }
+
+  .food-item {
+    width: 160px;
+    height: 160px;
+  }
+
+  .food-image {
+    height: 90px;
+    width: 90px;
+  }
+
+  .why-choose-chutnee-heading {
+    font-size: 26px;
+  }
+
+  .why-choose-sub-heading {
+    font-size: 18px;
+  }
+
+  .why-choose-text {
+    font-size: 13px;
+  }
+
+  .percentage-heading {
+    font-size: 24px;
+  }
+
+  .text {
+    font-size: 13px;
+  }
+
+  .percent-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

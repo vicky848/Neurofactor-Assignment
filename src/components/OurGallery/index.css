@@ -1,0 +1,48 @@
+.our-gallery-container{
+    height: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.gallery-heading{
+    font-size: 56px;
+    font-family: "Roboto";
+    font-weight: 400;
+    color: #EC1D84;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.gallery-image{
+    height: 300px;
+    width: 280px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.gallery-image:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .gallery-heading {
+    font-size: 36px;
+  }
+
+  .gallery-image {
+    height: 220px;
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-image {
+    height: 180px;
+    width: 160px;
+  }
+}

@@ -1,3 +1,47 @@
+
+I have build the entire website fully responsive by using REACT JS and CSS in it  
+
+I have created 9 components in it 
+
+1 About 
+2 BestSellerComponent
+3 Footer
+4 Header 
+5 HeroSection 
+6 Navbar 
+7 OurGallery 
+8 PopularDishes 
+9 ReserveComponent
+
+Tech Stack
+
+Frontend: React.js
+
+Styling: Pure CSS
+
+Icons: React Icons
+
+Hosting: ( Vercel )
+
+Clone the repository 
+
+https://github.com/vicky848/Neurofactor-Assignment.git 
+
+
+Navigate to the project folder 
+
+cd chutnee-app 
+
+Install dependencies 
+
+npm install 
+
+Run the development server 
+
+
+npm start 
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
